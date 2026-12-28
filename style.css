@@ -264,3 +264,8 @@ footer p{display:flex;flex-wrap:wrap;gap:0 24px;margin:12px var(--side) 0}footer
 /* 縦長のスマホ：足元がボタンの上で切れないよう高さで合わせる */
 @media(max-width:599px) and (min-height:740px){.b .man{width:auto;height:calc(min(100svh,940px) - 60px - 56vw - 34px);right:-7vw}}
 .why .say+.tx{margin-top:32px}
+
+.san3 .fig{margin:36px auto 32px}
+.san3 .say{text-align:center}
+.ask li p.tx{font:400 17px/1.9 var(--got);margin-top:4px}
+@media(min-width:900px){.san3 .fig{max-width:480px;margin:48px auto 40px}.ask li p.tx{font-size:19px}}
