@@ -257,3 +257,9 @@ footer p{display:flex;flex-wrap:wrap;gap:0 24px;margin:12px var(--side) 0}footer
 @media(min-width:600px) and (max-width:899px){.b .man{height:96%}}
 @media(min-width:900px){.b .man{height:103%}}
 @media(min-width:1200px){.b .man{right:17.2vw}}
+/* 講師写真 IMG_5300 */
+@media(max-width:599px){.b .man{width:49vw}}
+@media(min-width:900px){.b .man{height:95%}}
+@media(min-width:1200px){.b .man{right:17vw}}
+/* 縦長のスマホ：足元がボタンの上で切れないよう高さで合わせる */
+@media(max-width:599px) and (min-height:740px){.b .man{width:auto;height:calc(min(100svh,940px) - 60px - 56vw - 34px);right:-7vw}}
